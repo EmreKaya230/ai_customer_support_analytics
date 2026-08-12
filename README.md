@@ -226,8 +226,8 @@ See the Statistical Testing section above.
 **1. Clone and set up the environment**
 
 ```bash
-git clone https://github.com/EmreKaya230/ai-customer-support-analytics.git
-cd ai-customer-support-analytics
+git clone https://github.com/EmreKaya230/ai_customer_support_analytics.git
+cd ai_customer_support_analytics
 
 python -m venv .venv
 source .venv/bin/activate      # macOS / Linux
