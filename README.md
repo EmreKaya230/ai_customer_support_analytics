@@ -316,6 +316,6 @@ ai-customer-support-analytics/
 
 ## Conclusion
 
-The project set out to test whether chatbot conversation data could reveal something about business performance. On a synthetic dataset it produced two solid operational findings  a carrier with an 8x delay gap, and a volume versus-profit mismatch across categories plus one clear negative result on churn that four separate tests failed to overturn.
+The project set out to test whether chatbot conversation data could reveal something about business performance. On a synthetic dataset it produced two solid operational findings  a carrier with an 8x delay gap, and a volume versus profit mismatch across categories plus one clear negative result on churn that four separate tests failed to overturn.
 
 The more useful outcome was the data quality audit. Half the orders predate their customers, chat records are randomly linked to transactions, and a categorical inconsistency was concealing the second most common support topic. Finding those was more valuable than any of the charts, and reporting them is the part of the workflow I would want to be judged on.
