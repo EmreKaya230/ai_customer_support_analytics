@@ -1,0 +1,501 @@
+product_id,category,brand,product_name,supplier,price,cost,profit_margin,rating,release_date,defect_rate,complaint_probability,refund_probability,popularity_score
+PROD_00481,Robot Vacuum,Apple,Robot Vacuum 481,Supplier_C,646.58,458.29,0.29,4.0,2024-10-07,0.1,0.2,0.15,76
+PROD_00450,Laptop,Unknown,Laptop 450,Supplier_C,634.09,368.47,0.42,4.2,2025-05-20,0.05,0.12,0.08,55
+PROD_00476,Air Fryer,Lenovo,Air Fryer 476,Supplier_A,173.38,79.62,0.54,4.5,2024-07-16,0.15,0.3,0.18,73
+PROD_00435,Laptop,Philips,Laptop 435,Supplier_A,1061.53,784.52,0.26,3.9,2023-02-20,0.05,0.12,0.08,84
+PROD_00369,Smart Watch,Apple,Smart Watch 369,Supplier_D,236.24,120.2,0.49,3.0,2025-03-29,0.09,0.18,0.1,84
+PROD_00056,Air Fryer,Xiaomi,Air Fryer 56,Supplier_B,290.08,184.13,0.37,4.2,2023-11-30,0.15,0.3,0.18,92
+PROD_00323,Smart Watch,Lenovo,Smart Watch 323,Supplier_A,283.81,150.54,0.47,3.9,2025-01-26,0.09,0.18,0.1,56
+PROD_00077,Gaming Console,Sony,Gaming Console 77,Supplier_B,817.05,435.66,0.47,3.6,2023-05-16,0.05,0.12,0.06,8
+PROD_00105,Smartphone and Phone,Lenovo,Smartphone 105,Unknown,709.11,389.38,0.45,3.2,2025-08-16,0.08,0.22,0.1,53
+PROD_00348,Tablet,Apple,Tablet 348,Supplier_A,668.69,448.97,0.33,3.2,2023-11-23,0.06,0.14,0.07,84
+PROD_00416,Tablet,Sony,Tablet 416,Supplier_D,326.53,217.45,0.33,4.3,2025-05-30,0.06,0.14,0.07,54
+PROD_00221,Gaming Console,LG,Gaming Console 221,Supplier_D,793.48,391.76,0.51,3.7,2024-03-13,0.05,0.12,0.06,8
+PROD_00118,Robot Vacuum,Philips,Robot Vacuum 118,Supplier_C,470.62,228.28,0.51,4.4,2024-06-23,0.1,0.2,0.15,7
+PROD_00250,Air Fryer,Samsung,Air Fryer 250,Supplier_A,138.32,72.0,0.48,3.9,2023-05-21,0.15,0.3,0.18,21
+PROD_00174,Coffee Machine,Samsung,Coffee Machine 174,Supplier_A,312.48,197.59,0.37,4.2,2024-11-07,0.07,0.15,0.08,90
+PROD_00094,Coffee Machine,Samsung,Coffee Machine 94,Supplier_A,374.78,226.58,0.4,3.9,2025-11-09,0.07,0.15,0.08,51
+PROD_00326,Monitor,Lenovo,Monitor 326,Supplier_A,397.3,272.68,0.31,3.8,2023-09-19,0.04,0.1,0.05,58
+PROD_00276,Air Fryer,Xiaomi,Air Fryer 276,Supplier_D,228.83,158.85,0.31,4.0,2024-12-03,0.15,0.3,0.18,52
+PROD_00343,Smartphone and Phone,Lenovo,Smartphone 343,Supplier_C,499.73,226.77,0.55,3.9,2024-01-03,0.08,0.22,0.1,97
+PROD_00071,Smart Watch,Philips,Smart Watch 71,Supplier_C,182.31,124.54,0.32,3.9,2023-04-25,0.09,0.18,0.1,91
+PROD_00395,Robot Vacuum,Unknown,Robot Vacuum 395,Unknown,507.64,281.33,0.45,4.2,2024-11-07,0.1,0.2,0.15,99
+PROD_00010,Coffee Machine,Dell,Coffee Machine 10,Unknown,298.21,182.48,0.39,4.3,2023-07-03,0.07,0.15,0.08,89
+PROD_00251,Air Fryer,Xiaomi,Air Fryer 251,Supplier_D,167.1,86.74,0.48,3.5,2023-05-20,0.15,0.3,0.18,11
+PROD_00409,Robot Vacuum,LG,Robot Vacuum 409,Supplier_D,369.43,249.75,0.32,4.2,2023-12-23,0.1,0.2,0.15,73
+PROD_00424,Gaming Console,Xiaomi,Gaming Console 424,Supplier_B,625.42,439.85,0.3,4.1,2023-12-14,0.05,0.12,0.06,47
+PROD_00452,Smartphone and Phone,Samsung,Smartphone 452,Supplier_C,556.75,409.7,0.26,4.8,2023-12-27,0.08,0.22,0.1,8
+PROD_00173,Coffee Machine,Sony,Coffee Machine 173,Supplier_D,416.44,208.27,0.5,3.7,2023-03-06,0.07,0.15,0.08,59
+PROD_00031,Robot Vacuum,Apple,Robot Vacuum 31,Supplier_C,473.32,261.14,0.45,4.4,2023-07-09,0.1,0.2,0.15,48
+PROD_00449,Coffee Machine,Philips,Coffee Machine 449,Supplier_A,296.52,154.96,0.48,4.2,2023-07-08,0.07,0.15,0.08,16
+PROD_00091,Air Fryer,Dell,Air Fryer 91,Supplier_A,194.84,102.77,0.47,4.4,2025-11-01,0.15,0.3,0.18,34
+PROD_00382,Gaming Console,Philips,Gaming Console 382,Supplier_D,510.04,354.49,0.3,3.3,2025-11-13,0.05,0.12,0.06,21
+PROD_00132,Air Fryer,Philips,Air Fryer 132,Supplier_D,173.88,125.86,0.28,4.0,2025-09-27,0.15,0.3,0.18,25
+PROD_00365,Laptop,Sony,Laptop 365,Supplier_A,1611.77,1030.56,0.36,3.4,2023-05-23,0.05,0.12,0.08,29
+PROD_00074,Coffee Machine,LG,Coffee Machine 74,Unknown,95.71,66.1,0.31,4.6,2024-08-10,0.07,0.15,0.08,85
+PROD_00211,Headphones,Apple,Headphones 211,Supplier_D,100.83,61.78,0.39,4.6,2025-06-26,0.12,0.25,0.12,74
+PROD_00330,Coffee Machine,TechNova,Coffee Machine 330,Supplier_B,244.49,161.94,0.34,4.1,2023-03-23,0.07,0.15,0.08,70
+PROD_00370,Coffee Machine,TechNova,Coffee Machine 370,Supplier_B,327.54,231.32,0.29,5.0,2024-09-11,0.07,0.15,0.08,8
+PROD_00102,Monitor,Sony,Monitor 102,Supplier_A,313.8,163.16,0.48,3.6,2023-05-11,0.04,0.1,0.05,68
+PROD_00219,Tablet,TechNova,Tablet 219,Supplier_D,504.7,228.48,0.55,3.9,2025-09-21,0.06,0.14,0.07,76
+PROD_00155,Smart Watch,Sony,Smart Watch 155,Supplier_C,219.46,116.52,0.47,3.4,2025-03-28,0.09,0.18,0.1,99
+PROD_00226,Gaming Console,Samsung,Gaming Console 226,Supplier_A,464.52,304.62,0.34,2.8,2023-05-01,0.05,0.12,0.06,50
+PROD_00400,Air Fryer,Philips,Air Fryer 400,Supplier_A,177.88,81.88,0.54,5.0,2024-09-25,0.15,0.3,0.18,19
+PROD_00064,Air Fryer,Apple,Air Fryer 64,Supplier_A,179.62,101.82,0.43,5.0,2024-05-16,0.15,0.3,0.18,12
+PROD_00003,Smart Watch,Lenovo,Smart Watch 3,Supplier_A,341.4,154.35,0.55,4.8,2024-07-17,0.09,0.18,0.1,91
+PROD_00442,Laptop,Lenovo,Laptop 442,Supplier_A,1361.13,643.38,0.53,4.0,2024-02-03,0.05,0.12,0.08,59
+PROD_00341,Robot Vacuum,Lenovo,Robot Vacuum 341,Supplier_D,666.88,316.79,0.52,3.5,2025-04-24,0.1,0.2,0.15,11
+PROD_00083,Air Fryer,Apple,Air Fryer 83,Supplier_A,238.84,161.21,0.33,5.0,2025-07-28,0.15,0.3,0.18,23
+PROD_00285,Coffee Machine,Philips,Coffee Machine 285,Supplier_D,410.49,265.92,0.35,3.7,2023-11-20,0.07,0.15,0.08,49
+PROD_00210,Monitor,LG,Monitor 210,Supplier_C,496.26,353.11,0.29,3.9,2023-06-04,0.04,0.1,0.05,32
+PROD_00472,Coffee Machine,Xiaomi,Coffee Machine 472,Supplier_C,283.59,140.35,0.51,4.8,2024-07-21,0.07,0.15,0.08,42
+PROD_00182,Smartphone and Phone,Dell,Smartphone 182,Supplier_C,1020.74,684.07,0.33,4.1,2025-08-26,0.08,0.22,0.1,80
+PROD_00078,Gaming Console,Sony,Gaming Console 78,Supplier_D,428.08,238.92,0.44,3.6,2024-08-03,0.05,0.12,0.06,27
+PROD_00297,Robot Vacuum,Dell,Robot Vacuum 297,Supplier_B,412.64,289.92,0.3,4.8,2024-07-11,0.1,0.2,0.15,7
+PROD_00453,Gaming Console,TechNova,Gaming Console 453,Supplier_C,766.17,401.63,0.48,3.9,2025-11-26,0.05,0.12,0.06,39
+PROD_00496,Gaming Console,Apple,Gaming Console 496,Supplier_D,820.71,421.79,0.49,3.5,2025-01-05,0.05,0.12,0.06,21
+PROD_00426,Air Fryer,Sony,Air Fryer 426,Supplier_C,215.0,114.1,0.47,4.1,2024-04-08,0.15,0.3,0.18,83
+PROD_00034,Smartphone and Phone,Lenovo,Smartphone 34,Supplier_D,742.2,488.04,0.34,3.4,2025-05-01,0.08,0.22,0.1,33
+PROD_00080,Smartphone and Phone,Dell,Smartphone 80,Supplier_B,1010.61,733.46,0.27,3.1,2024-11-03,0.08,0.22,0.1,5
+PROD_00418,Smart Watch,Dell,Smart Watch 418,Supplier_B,164.6,119.35,0.27,4.1,2025-10-08,0.09,0.18,0.1,12
+PROD_00168,Air Fryer,Dell,Air Fryer 168,Supplier_D,168.92,107.82,0.36,2.8,2023-01-15,0.15,0.3,0.18,10
+PROD_00069,Tablet,Xiaomi,Tablet 69,Unknown,519.06,249.32,0.52,4.7,2024-03-25,0.06,0.14,0.07,13
+PROD_00001,Monitor,LG,Monitor 1,Supplier_C,301.85,206.44,0.32,4.3,2023-08-17,0.04,0.1,0.05,83
+PROD_00085,Air Fryer,TechNova,Air Fryer 85,Unknown,199.43,103.42,0.48,4.3,2024-06-26,0.15,0.3,0.18,32
+PROD_00012,Coffee Machine,LG,Coffee Machine 12,Supplier_B,335.4,228.53,0.32,4.5,2023-07-11,0.07,0.15,0.08,41
+PROD_00230,Gaming Console,Dell,Gaming Console 230,Supplier_A,552.26,375.84,0.32,4.1,2024-08-07,0.05,0.12,0.06,46
+PROD_00023,Smartphone and Phone,TechNova,Smartphone 23,Supplier_B,648.33,485.81,0.25,4.2,2023-11-23,0.08,0.22,0.1,2
+PROD_00324,Laptop,Samsung,Laptop 324,Supplier_A,1515.92,839.48,0.45,5.0,2023-10-31,0.05,0.12,0.08,91
+PROD_00079,Smart Watch,Apple,Smart Watch 79,Supplier_A,318.2,169.06,0.47,3.3,2024-10-06,0.09,0.18,0.1,6
+PROD_00248,Coffee Machine,Sony,Coffee Machine 248,Supplier_B,323.76,170.52,0.47,4.8,2023-06-14,0.07,0.15,0.08,24
+PROD_00073,Tablet,Lenovo,Tablet 73,Supplier_C,479.18,249.77,0.48,4.6,2023-03-07,0.06,0.14,0.07,25
+PROD_00475,Tablet,Xiaomi,Tablet 475,Supplier_C,276.63,139.44,0.5,3.9,2024-05-04,0.06,0.14,0.07,70
+PROD_00336,Air Fryer,Xiaomi,Air Fryer 336,Supplier_A,289.55,162.61,0.44,3.8,2025-04-12,0.15,0.3,0.18,50
+PROD_00019,Gaming Console,TechNova,Gaming Console 19,Supplier_A,489.65,353.55,0.28,3.6,2024-03-27,0.05,0.12,0.06,27
+PROD_00281,Gaming Console,LG,Gaming Console 281,Supplier_D,450.88,277.02,0.39,4.0,2023-05-21,0.05,0.12,0.06,55
+PROD_00125,Coffee Machine,Dell,Coffee Machine 125,Unknown,174.04,110.43,0.37,3.7,2024-02-12,0.07,0.15,0.08,82
+PROD_00443,Gaming Console,Apple,Gaming Console 443,Supplier_C,483.31,307.73,0.36,3.8,2025-02-25,0.05,0.12,0.06,77
+PROD_00249,Headphones,Apple,Headphones 249,Supplier_D,166.33,115.25,0.31,4.4,2024-01-16,0.12,0.25,0.12,74
+PROD_00040,Air Fryer,Sony,Air Fryer 40,Supplier_C,336.54,250.42,0.26,4.8,2025-02-14,0.15,0.3,0.18,85
+PROD_00461,Smartphone and Phone,Dell,Smartphone 461,Supplier_C,518.14,300.22,0.42,4.4,2025-12-23,0.08,0.22,0.1,21
+PROD_00047,Gaming Console,TechNova,Gaming Console 47,Supplier_D,470.41,229.62,0.51,4.5,2024-11-04,0.05,0.12,0.06,53
+PROD_00302,Robot Vacuum,TechNova,Robot Vacuum 302,Supplier_D,424.77,192.33,0.55,3.4,2024-06-24,0.1,0.2,0.15,5
+PROD_00196,Headphones,Dell,Headphones 196,Supplier_D,134.45,75.36,0.44,3.9,2023-05-05,0.12,0.25,0.12,46
+PROD_00359,Tablet,Sony,Tablet 359,Supplier_D,469.8,295.8,0.37,3.6,2024-04-01,0.06,0.14,0.07,8
+PROD_00282,Robot Vacuum,Samsung,Robot Vacuum 282,Supplier_D,308.77,169.02,0.45,4.0,2024-05-15,0.1,0.2,0.15,99
+PROD_00149,Monitor,Samsung,Monitor 149,Supplier_C,404.02,232.92,0.42,3.4,2024-06-26,0.04,0.1,0.05,37
+PROD_00156,Laptop,Samsung,Laptop 156,Unknown,1065.24,670.1,0.37,3.7,2025-02-03,0.05,0.12,0.08,26
+PROD_00447,Smartphone and Phone,LG,Smartphone 447,Supplier_B,1007.12,560.24,0.44,3.6,2023-10-30,0.08,0.22,0.1,69
+PROD_00183,Coffee Machine,Lenovo,Coffee Machine 183,Supplier_A,224.14,111.65,0.5,3.8,2024-05-12,0.07,0.15,0.08,42
+PROD_00070,Coffee Machine,Apple,Coffee Machine 70,Supplier_D,235.26,111.86,0.52,4.1,2024-10-26,0.07,0.15,0.08,65
+PROD_00245,Monitor,Dell,Monitor 245,Supplier_D,433.03,218.93,0.49,3.7,2023-11-19,0.04,0.1,0.05,84
+PROD_00299,Smartphone and Phone,Samsung,Smartphone 299,Supplier_C,864.5,412.85,0.52,3.7,2024-07-03,0.08,0.22,0.1,79
+PROD_00413,Smart Watch,Xiaomi,Smart Watch 413,Supplier_C,132.92,69.08,0.48,3.6,2024-09-14,0.09,0.18,0.1,8
+PROD_00303,Headphones,LG,Headphones 303,Supplier_D,176.27,90.11,0.49,3.8,2025-01-11,0.12,0.25,0.12,46
+PROD_00494,Smartphone and Phone,Lenovo,Smartphone 494,Supplier_A,619.02,383.23,0.38,4.7,2024-11-08,0.08,0.22,0.1,96
+PROD_00181,Robot Vacuum,Apple,Robot Vacuum 181,Supplier_D,505.41,364.88,0.28,4.5,2023-09-28,0.1,0.2,0.15,40
+PROD_00375,Coffee Machine,TechNova,Coffee Machine 375,Unknown,284.47,179.89,0.37,4.3,2024-06-27,0.07,0.15,0.08,90
+PROD_00133,Monitor,Samsung,Monitor 133,Supplier_A,391.91,209.0,0.47,3.7,2023-02-09,0.04,0.1,0.05,49
+PROD_00342,Monitor,LG,Monitor 342,Supplier_B,301.87,224.96,0.25,4.2,2023-02-20,0.04,0.1,0.05,13
+PROD_00438,Monitor,LG,Monitor 438,Supplier_D,141.56,79.49,0.44,4.1,2025-08-31,0.04,0.1,0.05,77
+PROD_00177,Headphones,Lenovo,Headphones 177,Supplier_D,109.82,67.11,0.39,3.6,2024-02-05,0.12,0.25,0.12,14
+PROD_00311,Smartphone and Phone,Apple,Smartphone 311,Supplier_A,996.64,455.34,0.54,4.8,2023-01-08,0.08,0.22,0.1,63
+PROD_00350,Laptop,Apple,Laptop 350,Supplier_D,1210.89,646.35,0.47,3.8,2025-02-22,0.05,0.12,0.08,58
+PROD_00486,Air Fryer,LG,Air Fryer 486,Supplier_C,167.67,109.93,0.34,3.1,2023-11-05,0.15,0.3,0.18,66
+PROD_00138,Smart Watch,Xiaomi,Smart Watch 138,Supplier_C,200.39,110.27,0.45,4.1,2023-04-29,0.09,0.18,0.1,3
+PROD_00498,Laptop,Sony,Laptop 498,Supplier_A,1074.36,786.32,0.27,4.4,2024-02-28,0.05,0.12,0.08,46
+PROD_00272,Laptop,Sony,Laptop 272,Supplier_B,1272.56,930.16,0.27,3.5,2023-01-20,0.05,0.12,0.08,93
+PROD_00441,Tablet,Xiaomi,Tablet 441,Supplier_D,415.01,245.7,0.41,4.3,2025-04-28,0.06,0.14,0.07,90
+PROD_00354,Laptop,Sony,Laptop 354,Supplier_A,812.84,466.43,0.43,3.8,2024-02-13,0.05,0.12,0.08,25
+PROD_00087,Smartphone and Phone,Lenovo,Smartphone 87,Supplier_A,833.99,515.64,0.38,4.6,2024-05-20,0.08,0.22,0.1,47
+PROD_00076,Air Fryer,Lenovo,Air Fryer 76,Supplier_C,251.7,181.32,0.28,4.9,2024-02-07,0.15,0.3,0.18,12
+PROD_00448,Smart Watch,Apple,Smart Watch 448,Supplier_B,266.29,156.55,0.41,3.7,2023-01-12,0.09,0.18,0.1,6
+PROD_00016,Gaming Console,Sony,Gaming Console 16,Supplier_B,539.49,293.65,0.46,3.9,2023-02-24,0.05,0.12,0.06,23
+PROD_00204,Coffee Machine,TechNova,Coffee Machine 204,Supplier_A,206.17,114.46,0.44,4.0,2023-10-15,0.07,0.15,0.08,26
+PROD_00275,Monitor,Apple,Monitor 275,Supplier_C,267.27,130.01,0.51,3.8,2023-05-31,0.04,0.1,0.05,80
+PROD_00394,Robot Vacuum,Apple,Robot Vacuum 394,Supplier_B,420.1,227.15,0.46,4.6,2023-05-24,0.1,0.2,0.15,85
+PROD_00020,Tablet,Dell,Tablet 20,Supplier_C,429.61,194.22,0.55,4.1,2025-07-08,0.06,0.14,0.07,9
+PROD_00454,Air Fryer,Philips,Air Fryer 454,Supplier_D,206.91,141.0,0.32,3.4,2025-09-08,0.15,0.3,0.18,9
+PROD_00339,Laptop,Apple,Laptop 339,Supplier_C,731.6,463.87,0.37,4.1,2023-11-29,0.05,0.12,0.08,40
+PROD_00057,Laptop,TechNova,Laptop 57,Supplier_A,555.1,356.92,0.36,4.6,2025-01-28,0.05,0.12,0.08,51
+PROD_00334,Coffee Machine,Lenovo,Coffee Machine 334,Supplier_D,287.6,143.37,0.5,3.6,2023-07-30,0.07,0.15,0.08,58
+PROD_00362,Robot Vacuum,LG,Robot Vacuum 362,Unknown,354.65,211.56,0.4,3.6,2025-03-27,0.1,0.2,0.15,73
+PROD_00239,Gaming Console,Xiaomi,Gaming Console 239,Supplier_B,355.4,210.75,0.41,4.1,2024-04-10,0.05,0.12,0.06,46
+PROD_00406,Smart Watch,LG,Smart Watch 406,Supplier_D,272.36,133.55,0.51,4.6,2024-01-28,0.09,0.18,0.1,76
+PROD_00308,Gaming Console,LG,Gaming Console 308,Supplier_B,387.25,255.07,0.34,3.1,2025-05-17,0.05,0.12,0.06,38
+PROD_00469,Robot Vacuum,Sony,Robot Vacuum 469,Supplier_D,330.01,148.65,0.55,3.6,2025-07-10,0.1,0.2,0.15,76
+PROD_00432,Smart Watch,Lenovo,Smart Watch 432,Supplier_A,175.55,81.26,0.54,4.1,2024-05-04,0.09,0.18,0.1,54
+PROD_00490,Tablet,TechNova,Tablet 490,Supplier_D,484.13,279.26,0.42,4.5,2024-03-14,0.06,0.14,0.07,71
+PROD_00026,Laptop,TechNova,Laptop 26,Supplier_A,1186.38,824.45,0.31,4.1,2024-07-23,0.05,0.12,0.08,59
+PROD_00366,Headphones,Philips,Headphones 366,Supplier_D,135.85,65.38,0.52,3.2,2024-07-25,0.12,0.25,0.12,45
+PROD_00043,Coffee Machine,Xiaomi,Coffee Machine 43,Supplier_B,335.48,187.15,0.44,4.5,2025-01-10,0.07,0.15,0.08,99
+PROD_00141,Coffee Machine,TechNova,Coffee Machine 141,Supplier_D,273.25,137.6,0.5,3.9,2023-06-25,0.07,0.15,0.08,8
+PROD_00419,Monitor,TechNova,Monitor 419,Supplier_C,354.37,188.34,0.47,4.4,2025-06-23,0.04,0.1,0.05,57
+PROD_00317,Air Fryer,Apple,Air Fryer 317,Supplier_A,312.78,206.22,0.34,4.8,2025-05-25,0.15,0.3,0.18,19
+PROD_00127,Robot Vacuum,Lenovo,Robot Vacuum 127,Supplier_B,527.11,261.32,0.5,4.2,2025-02-04,0.1,0.2,0.15,51
+PROD_00333,Gaming Console,Sony,Gaming Console 333,Supplier_B,246.43,175.37,0.29,4.0,2024-05-26,0.05,0.12,0.06,86
+PROD_00032,Headphones,Sony,Headphones 32,Supplier_C,122.58,87.81,0.28,4.5,2025-02-17,0.12,0.25,0.12,72
+PROD_00114,Coffee Machine,Apple,Coffee Machine 114,Supplier_A,302.24,204.05,0.32,4.2,2025-06-09,0.07,0.15,0.08,37
+PROD_00154,Laptop,Samsung,Laptop 154,Supplier_C,907.24,562.42,0.38,4.5,2024-09-30,0.05,0.12,0.08,24
+PROD_00212,Headphones,TechNova,Headphones 212,Supplier_C,116.6,53.54,0.54,4.1,2023-07-20,0.12,0.25,0.12,76
+PROD_00423,Air Fryer,TechNova,Air Fryer 423,Supplier_B,225.05,146.85,0.35,3.9,2025-08-27,0.15,0.3,0.18,87
+PROD_00058,Robot Vacuum,Samsung,Robot Vacuum 58,Supplier_A,642.13,414.46,0.35,4.2,2024-12-28,0.1,0.2,0.15,35
+PROD_00267,Air Fryer,Dell,Air Fryer 267,Supplier_B,199.56,112.59,0.44,4.0,2023-09-26,0.15,0.3,0.18,30
+PROD_00025,Gaming Console,Philips,Gaming Console 25,Supplier_D,678.85,353.88,0.48,4.4,2024-11-27,0.05,0.12,0.06,69
+PROD_00018,Smartphone and Phone,Sony,Smartphone 18,Supplier_B,506.61,244.01,0.52,4.4,2025-09-05,0.08,0.22,0.1,62
+PROD_00186,Monitor,Samsung,Monitor 186,Supplier_D,407.1,197.34,0.52,3.1,2024-01-25,0.04,0.1,0.05,64
+PROD_00067,Monitor,Unknown,Monitor 67,Supplier_B,320.02,233.39,0.27,4.1,2025-02-16,0.04,0.1,0.05,95
+PROD_00403,Headphones,Sony,Headphones 403,Supplier_C,128.48,74.91,0.42,4.5,2025-04-04,0.12,0.25,0.12,35
+PROD_00397,Tablet,Dell,Tablet 397,Supplier_D,381.02,255.0,0.33,4.7,2023-09-13,0.06,0.14,0.07,5
+PROD_00095,Headphones,Philips,Headphones 95,Supplier_A,115.39,63.96,0.45,4.5,2025-07-10,0.12,0.25,0.12,70
+PROD_00497,Coffee Machine,TechNova,Coffee Machine 497,Supplier_A,377.62,246.98,0.35,4.4,2023-08-05,0.07,0.15,0.08,45
+PROD_00355,Coffee Machine,Lenovo,Coffee Machine 355,Supplier_C,324.9,173.5,0.47,4.1,2025-07-31,0.07,0.15,0.08,51
+PROD_00024,Smart Watch,Samsung,Smart Watch 24,Supplier_A,244.99,156.87,0.36,3.9,2025-05-15,0.09,0.18,0.1,44
+PROD_00232,Tablet,Philips,Tablet 232,Supplier_C,430.27,322.62,0.25,3.6,2025-09-23,0.06,0.14,0.07,73
+PROD_00266,Smartphone and Phone,Philips,Smartphone 266,Supplier_D,851.19,509.94,0.4,4.0,2025-03-21,0.08,0.22,0.1,12
+PROD_00209,Gaming Console,Lenovo,Gaming Console 209,Supplier_A,852.85,535.57,0.37,3.8,2024-05-26,0.05,0.12,0.06,19
+PROD_00006,Tablet,Xiaomi,Tablet 6,Supplier_D,382.43,250.59,0.34,3.9,2023-10-13,0.06,0.14,0.07,8
+PROD_00117,Air Fryer,TechNova,Air Fryer 117,Supplier_C,221.01,114.85,0.48,4.8,2023-01-07,0.15,0.3,0.18,66
+PROD_00046,Headphones,Philips,Headphones 46,Supplier_A,236.8,126.92,0.46,3.1,2023-04-04,0.12,0.25,0.12,52
+PROD_00017,Monitor,Xiaomi,Monitor 17,Supplier_C,421.8,218.76,0.48,3.7,2024-02-12,0.04,0.1,0.05,86
+PROD_00473,Gaming Console,Unknown,Gaming Console 473,Supplier_A,337.74,215.66,0.36,4.1,2025-12-03,0.05,0.12,0.06,17
+PROD_00462,Headphones,Xiaomi,Headphones 462,Supplier_C,162.56,80.17,0.51,3.8,2024-11-10,0.12,0.25,0.12,71
+PROD_00004,Gaming Console,Xiaomi,Gaming Console 4,Supplier_D,562.34,357.38,0.36,3.9,2024-05-16,0.05,0.12,0.06,64
+PROD_00228,Laptop,Xiaomi,Laptop 228,Supplier_D,871.28,441.31,0.49,4.3,2024-06-27,0.05,0.12,0.08,29
+PROD_00483,Headphones,Xiaomi,Headphones 483,Supplier_C,106.19,57.75,0.46,4.0,2024-10-16,0.12,0.25,0.12,16
+PROD_00061,Robot Vacuum,Dell,Robot Vacuum 61,Supplier_D,506.34,292.18,0.42,4.2,2023-05-27,0.1,0.2,0.15,99
+PROD_00111,Air Fryer,Samsung,Air Fryer 111,Supplier_A,178.86,109.92,0.39,2.9,2024-11-27,0.15,0.3,0.18,40
+PROD_00325,Monitor,Sony,Monitor 325,Supplier_D,299.38,200.51,0.33,3.9,2025-05-30,0.04,0.1,0.05,15
+PROD_00298,Monitor,Lenovo,Monitor 298,Supplier_B,228.01,139.88,0.39,4.3,2024-07-31,0.04,0.1,0.05,92
+PROD_00030,Gaming Console,TechNova,Gaming Console 30,Supplier_D,535.08,282.65,0.47,4.2,2023-07-29,0.05,0.12,0.06,12
+PROD_00193,Monitor,Sony,Monitor 193,Supplier_B,266.22,186.89,0.3,4.4,2025-08-14,0.04,0.1,0.05,75
+PROD_00465,Gaming Console,Dell,Gaming Console 465,Supplier_C,601.67,344.65,0.43,4.4,2025-05-23,0.05,0.12,0.06,40
+PROD_00027,Smart Watch,Sony,Smart Watch 27,Supplier_C,266.09,145.76,0.45,4.2,2023-11-15,0.09,0.18,0.1,90
+PROD_00008,Smart Watch,Samsung,Smart Watch 8,Supplier_B,166.99,123.72,0.26,4.1,2023-06-28,0.09,0.18,0.1,62
+PROD_00463,Gaming Console,Sony,Gaming Console 463,Supplier_C,571.63,391.06,0.32,4.5,2025-06-25,0.05,0.12,0.06,93
+PROD_00109,Robot Vacuum,TechNova,Robot Vacuum 109,Supplier_D,381.72,220.49,0.42,3.5,2023-08-23,0.1,0.2,0.15,12
+PROD_00038,Air Fryer,Apple,Air Fryer 38,Supplier_D,182.61,92.87,0.49,5.0,2025-07-29,0.15,0.3,0.18,35
+PROD_00158,Headphones,TechNova,Headphones 158,Supplier_A,138.46,95.84,0.31,3.7,2025-11-25,0.12,0.25,0.12,17
+PROD_00477,Smart Watch,Xiaomi,Smart Watch 477,Supplier_D,244.17,163.13,0.33,4.4,2025-06-19,0.09,0.18,0.1,65
+PROD_00119,Headphones,TechNova,Headphones 119,Supplier_D,103.13,70.97,0.31,3.8,2025-10-22,0.12,0.25,0.12,94
+PROD_00115,Robot Vacuum,Lenovo,Robot Vacuum 115,Supplier_A,511.87,369.76,0.28,3.4,2023-11-20,0.1,0.2,0.15,42
+PROD_00176,Monitor,Dell,Monitor 176,Supplier_C,474.29,312.47,0.34,3.7,2025-11-18,0.04,0.1,0.05,32
+PROD_00195,Tablet,Unknown,Tablet 195,Unknown,213.17,116.44,0.45,3.7,2023-07-21,0.06,0.14,0.07,34
+PROD_00319,Robot Vacuum,Sony,Robot Vacuum 319,Supplier_B,311.31,152.56,0.51,2.6,2023-08-18,0.1,0.2,0.15,39
+PROD_00145,Gaming Console,Sony,Gaming Console 145,Supplier_A,467.47,215.17,0.54,4.5,2023-09-15,0.05,0.12,0.06,37
+PROD_00377,Smartphone and Phone,LG,Smartphone 377,Supplier_C,1015.27,658.71,0.35,4.3,2023-08-11,0.08,0.22,0.1,28
+PROD_00430,Smart Watch,Samsung,Smart Watch 430,Supplier_A,204.99,133.93,0.35,4.2,2024-04-26,0.09,0.18,0.1,88
+PROD_00205,Smart Watch,Xiaomi,Smart Watch 205,Supplier_D,289.51,201.62,0.3,3.5,2025-05-14,0.09,0.18,0.1,49
+PROD_00322,Smart Watch,Dell,Smart Watch 322,Supplier_B,171.71,123.96,0.28,3.6,2023-03-15,0.09,0.18,0.1,80
+PROD_00363,Tablet,TechNova,Tablet 363,Supplier_D,492.54,351.52,0.29,4.3,2024-11-03,0.06,0.14,0.07,45
+PROD_00455,Robot Vacuum,Samsung,Robot Vacuum 455,Supplier_C,305.51,166.96,0.45,4.3,2023-04-13,0.1,0.2,0.15,72
+PROD_00142,Smartphone and Phone,Sony,Smartphone 142,Supplier_A,923.96,682.62,0.26,4.2,2025-09-22,0.08,0.22,0.1,54
+PROD_00495,Smart Watch,Unknown,Smart Watch 495,Supplier_A,179.84,113.17,0.37,3.5,2025-12-08,0.09,0.18,0.1,83
+PROD_00068,Gaming Console,Unknown,Gaming Console 68,Supplier_C,656.72,364.65,0.44,3.9,2024-06-07,0.05,0.12,0.06,76
+PROD_00262,Laptop,LG,Laptop 262,Supplier_D,1075.27,755.5,0.3,4.4,2024-02-23,0.05,0.12,0.08,70
+PROD_00169,Tablet,TechNova,Tablet 169,Supplier_C,482.28,322.98,0.33,3.0,2023-05-26,0.06,0.14,0.07,45
+PROD_00384,Smartphone and Phone,Lenovo,Smartphone 384,Supplier_C,540.5,337.15,0.38,2.9,2025-02-27,0.08,0.22,0.1,23
+PROD_00246,Laptop,Xiaomi,Laptop 246,Supplier_B,1193.87,577.47,0.52,2.9,2023-04-27,0.05,0.12,0.08,21
+PROD_00194,Headphones,Sony,Headphones 194,Supplier_B,153.45,88.38,0.42,4.0,2023-04-21,0.12,0.25,0.12,19
+PROD_00256,Coffee Machine,TechNova,Coffee Machine 256,Supplier_D,192.21,122.08,0.36,3.4,2023-03-23,0.07,0.15,0.08,2
+PROD_00110,Air Fryer,Sony,Air Fryer 110,Supplier_A,136.16,85.02,0.38,4.4,2024-06-30,0.15,0.3,0.18,3
+PROD_00488,Headphones,Dell,Headphones 488,Supplier_B,149.11,111.4,0.25,4.7,2025-02-23,0.12,0.25,0.12,63
+PROD_00146,Smart Watch,Apple,Smart Watch 146,Supplier_D,185.5,131.39,0.29,4.6,2023-09-20,0.09,0.18,0.1,86
+PROD_00093,Monitor,Sony,Monitor 93,Supplier_D,172.16,113.5,0.34,4.7,2023-10-11,0.04,0.1,0.05,4
+PROD_00153,Air Fryer,LG,Air Fryer 153,Supplier_C,202.64,106.1,0.48,3.6,2024-02-16,0.15,0.3,0.18,40
+PROD_00229,Smart Watch,Xiaomi,Smart Watch 229,Supplier_C,209.51,137.82,0.34,4.1,2025-07-20,0.09,0.18,0.1,90
+PROD_00417,Laptop,Sony,Laptop 417,Supplier_A,1168.28,688.06,0.41,5.0,2024-10-21,0.05,0.12,0.08,24
+PROD_00084,Robot Vacuum,LG,Robot Vacuum 84,Supplier_B,615.52,346.76,0.44,4.4,2023-10-20,0.1,0.2,0.15,73
+PROD_00273,Smart Watch,LG,Smart Watch 273,Supplier_C,130.2,73.68,0.43,4.6,2025-07-27,0.09,0.18,0.1,34
+PROD_00166,Smart Watch,Samsung,Smart Watch 166,Supplier_C,279.55,200.1,0.28,3.3,2024-04-16,0.09,0.18,0.1,99
+PROD_00164,Gaming Console,Samsung,Gaming Console 164,Supplier_C,713.05,398.89,0.44,4.6,2024-11-23,0.05,0.12,0.06,37
+PROD_00200,Smart Watch,TechNova,Smart Watch 200,Supplier_D,132.48,91.31,0.31,4.3,2024-05-24,0.09,0.18,0.1,21
+PROD_00238,Headphones,Unknown,Headphones 238,Supplier_C,148.37,100.57,0.32,3.5,2023-05-05,0.12,0.25,0.12,85
+PROD_00075,Robot Vacuum,Lenovo,Robot Vacuum 75,Supplier_A,538.18,254.36,0.53,3.5,2025-04-01,0.1,0.2,0.15,14
+PROD_00315,Air Fryer,Philips,Air Fryer 315,Supplier_C,283.71,194.54,0.31,3.5,2023-11-27,0.15,0.3,0.18,78
+PROD_00223,Robot Vacuum,Philips,Robot Vacuum 223,Supplier_D,523.02,305.4,0.42,4.5,2023-05-01,0.1,0.2,0.15,61
+PROD_00480,Coffee Machine,TechNova,Coffee Machine 480,Supplier_D,322.77,198.16,0.39,4.3,2024-04-25,0.07,0.15,0.08,83
+PROD_00120,Monitor,TechNova,Monitor 120,Supplier_B,375.52,256.69,0.32,4.5,2024-01-01,0.04,0.1,0.05,68
+PROD_00287,Coffee Machine,Dell,Coffee Machine 287,Supplier_C,279.64,131.89,0.53,3.8,2024-11-09,0.07,0.15,0.08,24
+PROD_00305,Smart Watch,Lenovo,Smart Watch 305,Supplier_B,235.05,164.49,0.3,4.1,2024-05-29,0.09,0.18,0.1,53
+PROD_00425,Monitor,Dell,Monitor 425,Supplier_D,353.89,178.66,0.5,3.8,2023-06-23,0.04,0.1,0.05,11
+PROD_00361,Air Fryer,Samsung,Air Fryer 361,Supplier_A,189.3,100.39,0.47,3.2,2024-01-31,0.15,0.3,0.18,21
+PROD_00408,Gaming Console,TechNova,Gaming Console 408,Supplier_D,519.66,236.08,0.55,4.4,2025-02-15,0.05,0.12,0.06,25
+PROD_00235,Tablet,Philips,Tablet 235,Supplier_C,478.99,269.53,0.44,3.8,2024-08-30,0.06,0.14,0.07,89
+PROD_00381,Smart Watch,TechNova,Smart Watch 381,Supplier_C,284.92,173.73,0.39,4.5,2025-06-12,0.09,0.18,0.1,45
+PROD_00479,Laptop,Samsung,Laptop 479,Supplier_A,1134.95,720.44,0.37,3.8,2024-08-08,0.05,0.12,0.08,4
+PROD_00391,Robot Vacuum,Apple,Robot Vacuum 391,Supplier_C,448.29,252.13,0.44,4.5,2024-08-02,0.1,0.2,0.15,6
+PROD_00279,Robot Vacuum,Philips,Robot Vacuum 279,Supplier_B,496.26,294.98,0.41,3.9,2023-09-29,0.1,0.2,0.15,79
+PROD_00037,Smart Watch,Samsung,Smart Watch 37,Supplier_A,221.58,159.95,0.28,4.2,2023-03-30,0.09,0.18,0.1,30
+PROD_00197,Tablet,Samsung,Tablet 197,Supplier_D,488.56,332.84,0.32,4.2,2025-04-04,0.06,0.14,0.07,71
+PROD_00140,Smartphone and Phone,Apple,Smartphone 140,Supplier_D,665.46,409.6,0.38,4.5,2023-11-06,0.08,0.22,0.1,87
+PROD_00372,Gaming Console,LG,Gaming Console 372,Unknown,656.6,373.68,0.43,3.9,2023-08-25,0.05,0.12,0.06,41
+PROD_00254,Monitor,Philips,Monitor 254,Supplier_B,388.28,244.99,0.37,3.7,2023-09-03,0.04,0.1,0.05,32
+PROD_00290,Air Fryer,Samsung,Air Fryer 290,Supplier_C,244.25,155.69,0.36,3.6,2024-05-09,0.15,0.3,0.18,50
+PROD_00291,Headphones,Lenovo,Headphones 291,Supplier_A,141.28,96.4,0.32,3.5,2023-08-01,0.12,0.25,0.12,62
+PROD_00060,Laptop,Dell,Laptop 60,Supplier_D,780.66,570.65,0.27,4.7,2024-06-30,0.05,0.12,0.08,89
+PROD_00112,Smartphone and Phone,TechNova,Smartphone 112,Supplier_A,1277.98,879.61,0.31,3.7,2023-08-17,0.08,0.22,0.1,62
+PROD_00090,Laptop,Xiaomi,Laptop 90,Supplier_B,525.54,380.04,0.28,5.0,2025-03-28,0.05,0.12,0.08,51
+PROD_00269,Smartphone and Phone,Philips,Smartphone 269,Supplier_A,837.73,521.53,0.38,4.1,2025-07-25,0.08,0.22,0.1,36
+PROD_00007,Headphones,Samsung,Headphones 7,Supplier_B,141.4,91.73,0.35,4.2,2023-07-29,0.12,0.25,0.12,6
+PROD_00368,Coffee Machine,TechNova,Coffee Machine 368,Supplier_A,253.3,133.32,0.47,4.1,2025-11-09,0.07,0.15,0.08,12
+PROD_00352,Laptop,Samsung,Laptop 352,Supplier_C,1417.08,920.39,0.35,4.3,2025-08-21,0.05,0.12,0.08,97
+PROD_00393,Smart Watch,Samsung,Smart Watch 393,Supplier_A,175.38,108.05,0.38,4.1,2025-06-02,0.09,0.18,0.1,86
+PROD_00159,Gaming Console,Dell,Gaming Console 159,Supplier_C,632.63,301.14,0.52,5.0,2025-07-13,0.05,0.12,0.06,8
+PROD_00151,Monitor,Samsung,Monitor 151,Supplier_D,241.21,161.52,0.33,3.5,2025-05-16,0.04,0.1,0.05,53
+PROD_00178,Robot Vacuum,Lenovo,Robot Vacuum 178,Supplier_B,376.36,269.71,0.28,3.8,2024-07-24,0.1,0.2,0.15,76
+PROD_00422,Tablet,Apple,Tablet 422,Supplier_A,348.86,239.55,0.31,4.4,2025-12-11,0.06,0.14,0.07,83
+PROD_00185,Monitor,Samsung,Monitor 185,Supplier_B,328.97,148.15,0.55,3.9,2025-04-13,0.04,0.1,0.05,77
+PROD_00288,Air Fryer,Apple,Air Fryer 288,Supplier_C,145.91,80.97,0.45,3.5,2025-12-19,0.15,0.3,0.18,28
+PROD_00011,Tablet,Lenovo,Tablet 11,Supplier_D,355.12,161.47,0.55,3.7,2023-03-03,0.06,0.14,0.07,1
+PROD_00389,Laptop,Philips,Laptop 389,Supplier_C,865.58,415.3,0.52,4.0,2023-04-01,0.05,0.12,0.08,64
+PROD_00104,Coffee Machine,Philips,Coffee Machine 104,Supplier_D,197.52,105.7,0.46,3.9,2025-02-20,0.07,0.15,0.08,26
+PROD_00082,Gaming Console,TechNova,Gaming Console 82,Supplier_B,573.0,402.61,0.3,4.0,2025-03-21,0.05,0.12,0.06,99
+PROD_00039,Air Fryer,Lenovo,Air Fryer 39,Supplier_A,108.37,77.49,0.28,3.9,2023-09-13,0.15,0.3,0.18,24
+PROD_00321,Tablet,Dell,Tablet 321,Supplier_D,476.6,351.25,0.26,4.6,2023-11-02,0.06,0.14,0.07,30
+PROD_00199,Tablet,Lenovo,Tablet 199,Supplier_D,254.81,157.35,0.38,4.3,2023-08-12,0.06,0.14,0.07,63
+PROD_00263,Smart Watch,Philips,Smart Watch 263,Supplier_D,262.0,127.94,0.51,3.8,2024-10-05,0.09,0.18,0.1,98
+PROD_00147,Coffee Machine,Xiaomi,Coffee Machine 147,Supplier_D,274.98,205.03,0.25,3.5,2025-08-31,0.07,0.15,0.08,96
+PROD_00401,Gaming Console,Xiaomi,Gaming Console 401,Supplier_B,526.22,373.13,0.29,4.2,2025-04-16,0.05,0.12,0.06,75
+PROD_00148,Air Fryer,Samsung,Air Fryer 148,Supplier_A,303.88,204.36,0.33,2.6,2023-12-05,0.15,0.3,0.18,25
+PROD_00313,Laptop,Xiaomi,Laptop 313,Supplier_A,367.93,181.84,0.51,4.4,2023-09-25,0.05,0.12,0.08,55
+PROD_00292,Smartphone and Phone,Samsung,Smartphone 292,Supplier_B,572.27,338.95,0.41,3.8,2023-10-03,0.08,0.22,0.1,13
+PROD_00124,Gaming Console,Unknown,Gaming Console 124,Supplier_B,483.93,244.13,0.5,3.4,2025-11-05,0.05,0.12,0.06,6
+PROD_00376,Monitor,Sony,Monitor 376,Supplier_B,370.43,171.2,0.54,4.3,2023-03-20,0.04,0.1,0.05,18
+PROD_00097,Tablet,Dell,Tablet 97,Supplier_B,445.32,292.28,0.34,3.5,2023-04-07,0.06,0.14,0.07,63
+PROD_00144,Robot Vacuum,LG,Robot Vacuum 144,Supplier_D,258.92,185.85,0.28,4.9,2025-12-26,0.1,0.2,0.15,11
+PROD_00240,Smartphone and Phone,Xiaomi,Smartphone 240,Supplier_D,735.57,512.49,0.3,4.9,2023-04-28,0.08,0.22,0.1,47
+PROD_00278,Headphones,LG,Headphones 278,Supplier_A,106.12,74.1,0.3,3.1,2024-06-27,0.12,0.25,0.12,86
+PROD_00098,Air Fryer,Sony,Air Fryer 98,Supplier_C,234.8,158.37,0.33,3.7,2023-08-13,0.15,0.3,0.18,47
+PROD_00357,Tablet,Sony,Tablet 357,Supplier_B,488.86,261.28,0.47,3.7,2024-09-17,0.06,0.14,0.07,38
+PROD_00123,Laptop,Apple,Laptop 123,Supplier_D,1310.46,841.76,0.36,4.5,2024-09-03,0.05,0.12,0.08,36
+PROD_00184,Laptop,Lenovo,Laptop 184,Supplier_C,1420.89,707.01,0.5,4.3,2025-08-26,0.05,0.12,0.08,31
+PROD_00203,Tablet,Sony,Tablet 203,Supplier_A,395.64,251.41,0.36,3.4,2025-07-07,0.06,0.14,0.07,74
+PROD_00247,Smart Watch,Dell,Smart Watch 247,Supplier_B,332.83,214.34,0.36,4.2,2025-06-11,0.09,0.18,0.1,42
+PROD_00312,Headphones,Philips,Headphones 312,Supplier_A,127.66,87.51,0.31,3.8,2024-11-14,0.12,0.25,0.12,31
+PROD_00415,Air Fryer,Apple,Air Fryer 415,Supplier_A,138.75,63.84,0.54,4.1,2024-06-03,0.15,0.3,0.18,19
+PROD_00358,Robot Vacuum,TechNova,Robot Vacuum 358,Supplier_D,339.82,177.58,0.48,4.0,2024-04-11,0.1,0.2,0.15,52
+PROD_00306,Tablet,Philips,Tablet 306,Supplier_D,507.51,356.58,0.3,4.4,2023-04-15,0.06,0.14,0.07,83
+PROD_00404,Tablet,Philips,Tablet 404,Supplier_C,258.92,135.19,0.48,4.5,2024-08-28,0.06,0.14,0.07,59
+PROD_00383,Smart Watch,Lenovo,Smart Watch 383,Supplier_A,231.5,109.57,0.53,4.5,2023-08-25,0.09,0.18,0.1,30
+PROD_00126,Tablet,Sony,Tablet 126,Supplier_D,481.91,302.59,0.37,3.5,2023-11-10,0.06,0.14,0.07,68
+PROD_00489,Gaming Console,LG,Gaming Console 489,Supplier_D,587.32,282.46,0.52,4.0,2023-09-11,0.05,0.12,0.06,62
+PROD_00224,Laptop,Sony,Laptop 224,Supplier_B,1037.1,631.95,0.39,4.0,2023-04-12,0.05,0.12,0.08,29
+PROD_00427,Robot Vacuum,Lenovo,Robot Vacuum 427,Supplier_C,428.95,316.15,0.26,3.8,2025-11-21,0.1,0.2,0.15,47
+PROD_00220,Coffee Machine,Apple,Coffee Machine 220,Supplier_B,172.92,89.98,0.48,3.7,2025-09-12,0.07,0.15,0.08,14
+PROD_00130,Robot Vacuum,Lenovo,Robot Vacuum 130,Supplier_C,633.87,286.12,0.55,3.7,2023-02-01,0.1,0.2,0.15,63
+PROD_00429,Smartphone and Phone,Lenovo,Smartphone 429,Supplier_A,367.06,244.42,0.33,4.7,2023-11-07,0.08,0.22,0.1,38
+PROD_00485,Air Fryer,LG,Air Fryer 485,Supplier_B,190.07,135.59,0.29,4.4,2023-10-11,0.15,0.3,0.18,59
+PROD_00335,Gaming Console,Apple,Gaming Console 335,Supplier_D,777.15,371.66,0.52,5.0,2024-12-25,0.05,0.12,0.06,44
+PROD_00385,Coffee Machine,Dell,Coffee Machine 385,Supplier_C,248.51,141.12,0.43,4.0,2024-01-25,0.07,0.15,0.08,34
+PROD_00410,Air Fryer,Lenovo,Air Fryer 410,Supplier_B,239.33,114.06,0.52,4.5,2024-08-09,0.15,0.3,0.18,46
+PROD_00300,Headphones,LG,Headphones 300,Supplier_A,119.19,68.42,0.43,3.5,2024-12-03,0.12,0.25,0.12,97
+PROD_00295,Laptop,TechNova,Laptop 295,Supplier_D,937.65,477.49,0.49,3.8,2023-08-08,0.05,0.12,0.08,21
+PROD_00374,Headphones,Dell,Headphones 374,Supplier_D,157.02,78.44,0.5,4.0,2024-01-01,0.12,0.25,0.12,19
+PROD_00347,Air Fryer,Samsung,Air Fryer 347,Supplier_B,166.24,92.16,0.45,3.8,2024-06-30,0.15,0.3,0.18,75
+PROD_00113,Smartphone and Phone,Apple,Smartphone 113,Supplier_C,777.09,568.44,0.27,3.7,2024-08-24,0.08,0.22,0.1,1
+PROD_00180,Smart Watch,Unknown,Smart Watch 180,Supplier_A,268.63,160.85,0.4,3.5,2024-03-14,0.09,0.18,0.1,60
+PROD_00478,Air Fryer,Sony,Air Fryer 478,Supplier_B,142.19,97.52,0.31,3.8,2023-06-08,0.15,0.3,0.18,83
+PROD_00353,Smart Watch,Dell,Smart Watch 353,Supplier_B,257.0,124.2,0.52,4.9,2024-03-31,0.09,0.18,0.1,38
+PROD_00337,Headphones,Dell,Headphones 337,Supplier_D,99.1,50.14,0.49,3.9,2023-11-13,0.12,0.25,0.12,92
+PROD_00492,Smart Watch,Philips,Smart Watch 492,Supplier_D,267.86,134.37,0.5,3.5,2025-04-29,0.09,0.18,0.1,91
+PROD_00405,Robot Vacuum,Samsung,Robot Vacuum 405,Supplier_D,791.66,576.26,0.27,4.1,2023-09-18,0.1,0.2,0.15,22
+PROD_00234,Smartphone and Phone,Philips,Smartphone 234,Supplier_B,411.59,267.65,0.35,3.5,2024-01-24,0.08,0.22,0.1,82
+PROD_00457,Coffee Machine,Apple,Coffee Machine 457,Supplier_D,494.73,294.1,0.41,3.3,2023-06-09,0.07,0.15,0.08,20
+PROD_00318,Gaming Console,LG,Gaming Console 318,Supplier_D,538.29,303.1,0.44,4.3,2023-01-20,0.05,0.12,0.06,49
+PROD_00165,Coffee Machine,Dell,Coffee Machine 165,Supplier_A,128.0,79.58,0.38,3.4,2023-02-13,0.07,0.15,0.08,4
+PROD_00137,Air Fryer,TechNova,Air Fryer 137,Supplier_B,183.09,111.19,0.39,4.8,2024-05-05,0.15,0.3,0.18,94
+PROD_00198,Headphones,Apple,Headphones 198,Supplier_D,125.63,90.9,0.28,4.5,2024-11-25,0.12,0.25,0.12,46
+PROD_00259,Smartphone and Phone,Sony,Smartphone 259,Supplier_A,364.25,227.34,0.38,3.7,2025-06-12,0.08,0.22,0.1,77
+PROD_00233,Air Fryer,Lenovo,Air Fryer 233,Supplier_C,275.28,188.49,0.32,3.9,2023-11-14,0.15,0.3,0.18,68
+PROD_00116,Tablet,Apple,Tablet 116,Supplier_A,349.92,232.39,0.34,5.0,2025-07-18,0.06,0.14,0.07,38
+PROD_00121,Smart Watch,Philips,Smart Watch 121,Supplier_B,219.35,148.36,0.32,4.9,2025-05-11,0.09,0.18,0.1,13
+PROD_00356,Headphones,Xiaomi,Headphones 356,Supplier_B,157.96,71.94,0.54,4.3,2024-12-17,0.12,0.25,0.12,63
+PROD_00225,Air Fryer,LG,Air Fryer 225,Supplier_A,187.26,136.73,0.27,3.5,2025-02-15,0.15,0.3,0.18,51
+PROD_00411,Laptop,Apple,Laptop 411,Supplier_B,886.62,491.76,0.45,3.9,2025-04-11,0.05,0.12,0.08,60
+PROD_00439,Monitor,Dell,Monitor 439,Supplier_A,335.39,205.96,0.39,4.4,2023-05-30,0.04,0.1,0.05,87
+PROD_00128,Coffee Machine,Sony,Coffee Machine 128,Supplier_B,242.26,121.05,0.5,3.8,2023-11-27,0.07,0.15,0.08,87
+PROD_00286,Air Fryer,TechNova,Air Fryer 286,Supplier_C,195.15,96.61,0.5,3.6,2025-06-16,0.15,0.3,0.18,8
+PROD_00433,Gaming Console,LG,Gaming Console 433,Supplier_B,405.79,266.37,0.34,4.1,2024-02-12,0.05,0.12,0.06,24
+PROD_00108,Coffee Machine,Dell,Coffee Machine 108,Supplier_B,361.19,240.38,0.33,4.3,2023-01-24,0.07,0.15,0.08,51
+PROD_00378,Coffee Machine,Lenovo,Coffee Machine 378,Unknown,290.16,137.55,0.53,4.0,2025-06-08,0.07,0.15,0.08,2
+PROD_00332,Smartphone and Phone,Dell,Smartphone 332,Supplier_B,991.35,532.53,0.46,3.9,2024-03-06,0.08,0.22,0.1,60
+PROD_00134,Monitor,Philips,Monitor 134,Supplier_D,305.15,188.34,0.38,4.2,2023-08-18,0.04,0.1,0.05,63
+PROD_00371,Laptop,TechNova,Laptop 371,Supplier_D,984.21,679.87,0.31,3.6,2023-02-26,0.05,0.12,0.08,62
+PROD_00045,Headphones,Xiaomi,Headphones 45,Supplier_C,94.92,45.39,0.52,3.2,2023-05-23,0.12,0.25,0.12,86
+PROD_00471,Robot Vacuum,Philips,Robot Vacuum 471,Supplier_D,535.0,269.9,0.5,4.3,2024-05-21,0.1,0.2,0.15,39
+PROD_00066,Robot Vacuum,LG,Robot Vacuum 66,Supplier_D,466.88,287.65,0.38,3.6,2025-08-04,0.1,0.2,0.15,53
+PROD_00284,Air Fryer,TechNova,Air Fryer 284,Supplier_B,218.29,151.2,0.31,4.1,2024-08-06,0.15,0.3,0.18,58
+PROD_00086,Smartphone and Phone,Samsung,Smartphone 86,Supplier_B,558.29,363.71,0.35,3.8,2023-10-13,0.08,0.22,0.1,3
+PROD_00243,Headphones,Samsung,Headphones 243,Supplier_A,118.92,79.11,0.33,4.1,2025-10-26,0.12,0.25,0.12,77
+PROD_00187,Coffee Machine,Xiaomi,Coffee Machine 187,Supplier_B,251.92,134.78,0.46,4.1,2023-07-13,0.07,0.15,0.08,96
+PROD_00392,Laptop,Sony,Laptop 392,Supplier_A,1059.78,504.94,0.52,4.1,2025-01-15,0.05,0.12,0.08,96
+PROD_00160,Robot Vacuum,Dell,Robot Vacuum 160,Supplier_A,600.6,385.09,0.36,4.5,2023-05-09,0.1,0.2,0.15,82
+PROD_00013,Monitor,Xiaomi,Monitor 13,Supplier_C,335.28,160.47,0.52,4.6,2024-03-23,0.04,0.1,0.05,62
+PROD_00036,Air Fryer,Philips,Air Fryer 36,Supplier_C,243.0,146.44,0.4,3.1,2024-06-25,0.15,0.3,0.18,22
+PROD_00029,Monitor,Apple,Monitor 29,Supplier_C,247.69,180.17,0.27,3.8,2024-11-20,0.04,0.1,0.05,16
+PROD_00171,Robot Vacuum,Dell,Robot Vacuum 171,Supplier_D,436.18,246.58,0.43,4.1,2024-04-13,0.1,0.2,0.15,12
+PROD_00143,Robot Vacuum,Xiaomi,Robot Vacuum 143,Supplier_A,253.74,120.8,0.52,3.5,2023-05-22,0.1,0.2,0.15,23
+PROD_00407,Smartphone and Phone,Apple,Smartphone 407,Unknown,926.98,564.13,0.39,3.6,2025-11-05,0.08,0.22,0.1,8
+PROD_00222,Air Fryer,LG,Air Fryer 222,Supplier_C,179.19,101.03,0.44,3.3,2025-04-01,0.15,0.3,0.18,76
+PROD_00096,Air Fryer,TechNova,Air Fryer 96,Supplier_B,89.74,64.46,0.28,4.3,2023-06-07,0.15,0.3,0.18,90
+PROD_00052,Robot Vacuum,Apple,Robot Vacuum 52,Supplier_A,297.02,155.73,0.48,4.9,2025-02-17,0.1,0.2,0.15,86
+PROD_00241,Robot Vacuum,Sony,Robot Vacuum 241,Supplier_A,416.36,303.16,0.27,4.2,2023-04-13,0.1,0.2,0.15,13
+PROD_00399,Smart Watch,Xiaomi,Smart Watch 399,Supplier_D,282.54,138.22,0.51,4.0,2025-04-11,0.09,0.18,0.1,5
+PROD_00387,Laptop,Apple,Laptop 387,Supplier_C,1127.38,635.47,0.44,2.9,2023-04-01,0.05,0.12,0.08,95
+PROD_00179,Gaming Console,Samsung,Gaming Console 179,Supplier_D,681.52,419.31,0.38,4.5,2025-09-21,0.05,0.12,0.06,79
+PROD_00042,Coffee Machine,Samsung,Coffee Machine 42,Supplier_B,190.15,100.07,0.47,4.7,2024-08-23,0.07,0.15,0.08,17
+PROD_00445,Laptop,Lenovo,Laptop 445,Supplier_B,1572.96,962.09,0.39,3.6,2025-03-29,0.05,0.12,0.08,26
+PROD_00396,Smartphone and Phone,Samsung,Smartphone 396,Supplier_D,258.67,193.52,0.25,3.9,2024-10-04,0.08,0.22,0.1,86
+PROD_00207,Tablet,Sony,Tablet 207,Supplier_B,469.82,312.07,0.34,4.2,2024-07-24,0.06,0.14,0.07,7
+PROD_00283,Tablet,TechNova,Tablet 283,Supplier_A,501.19,284.53,0.43,4.2,2025-01-26,0.06,0.14,0.07,64
+PROD_00255,Monitor,Sony,Monitor 255,Supplier_C,250.35,161.13,0.36,4.4,2024-05-19,0.04,0.1,0.05,73
+PROD_00421,Coffee Machine,Lenovo,Coffee Machine 421,Supplier_A,361.88,197.18,0.46,3.6,2024-03-13,0.07,0.15,0.08,19
+PROD_00005,Tablet,Xiaomi,Tablet 5,Supplier_B,412.22,206.59,0.5,3.7,2024-04-02,0.06,0.14,0.07,4
+PROD_00257,Robot Vacuum,Dell,Robot Vacuum 257,Supplier_B,524.52,278.7,0.47,3.7,2023-06-17,0.1,0.2,0.15,67
+PROD_00458,Robot Vacuum,Sony,Robot Vacuum 458,Supplier_A,286.91,182.65,0.36,3.8,2025-07-23,0.1,0.2,0.15,84
+PROD_00101,Headphones,Xiaomi,Headphones 101,Supplier_A,103.25,69.3,0.33,3.9,2025-05-14,0.12,0.25,0.12,17
+PROD_00227,Tablet,Xiaomi,Tablet 227,Supplier_D,243.1,147.44,0.39,4.3,2025-10-03,0.06,0.14,0.07,38
+PROD_00214,Laptop,Lenovo,Laptop 214,Supplier_D,2131.46,1287.83,0.4,4.2,2023-01-31,0.05,0.12,0.08,98
+PROD_00437,Tablet,LG,Tablet 437,Supplier_A,360.95,164.33,0.54,3.7,2024-05-16,0.06,0.14,0.07,33
+PROD_00172,Gaming Console,Xiaomi,Gaming Console 172,Supplier_D,502.72,314.99,0.37,4.4,2023-05-19,0.05,0.12,0.06,63
+PROD_00099,Coffee Machine,Dell,Coffee Machine 99,Supplier_B,478.06,268.04,0.44,3.8,2023-11-10,0.07,0.15,0.08,26
+PROD_00293,Robot Vacuum,Samsung,Robot Vacuum 293,Supplier_C,444.51,282.24,0.37,4.4,2024-06-25,0.1,0.2,0.15,10
+PROD_00216,Headphones,Apple,Headphones 216,Supplier_B,205.37,137.58,0.33,4.7,2024-04-29,0.12,0.25,0.12,8
+PROD_00062,Air Fryer,Dell,Air Fryer 62,Supplier_C,163.82,86.01,0.47,4.2,2023-12-17,0.15,0.3,0.18,62
+PROD_00048,Robot Vacuum,Apple,Robot Vacuum 48,Supplier_C,651.3,331.06,0.49,3.9,2024-08-15,0.1,0.2,0.15,40
+PROD_00033,Laptop,Lenovo,Laptop 33,Supplier_C,1115.74,505.16,0.55,4.4,2023-07-18,0.05,0.12,0.08,25
+PROD_00268,Smart Watch,LG,Smart Watch 268,Supplier_C,202.14,140.61,0.3,3.8,2024-09-06,0.09,0.18,0.1,66
+PROD_00328,Headphones,Lenovo,Headphones 328,Supplier_A,134.64,74.7,0.45,4.2,2024-09-23,0.12,0.25,0.12,50
+PROD_00201,Smartphone and Phone,Philips,Smartphone 201,Supplier_D,612.6,454.8,0.26,4.8,2024-01-28,0.08,0.22,0.1,11
+PROD_00456,Smart Watch,Sony,Smart Watch 456,Supplier_A,222.71,132.35,0.41,4.0,2024-05-25,0.09,0.18,0.1,54
+PROD_00028,Headphones,Lenovo,Headphones 28,Supplier_A,129.89,62.2,0.52,4.5,2024-03-16,0.12,0.25,0.12,40
+PROD_00398,Air Fryer,LG,Air Fryer 398,Supplier_B,218.95,107.22,0.51,4.1,2024-09-07,0.15,0.3,0.18,11
+PROD_00231,Laptop,LG,Laptop 231,Supplier_D,779.56,504.89,0.35,4.3,2025-05-16,0.05,0.12,0.08,69
+PROD_00261,Air Fryer,Apple,Air Fryer 261,Supplier_D,81.37,39.55,0.51,3.8,2024-06-18,0.15,0.3,0.18,5
+PROD_00379,Tablet,Samsung,Tablet 379,Supplier_C,480.9,302.77,0.37,4.2,2024-12-08,0.06,0.14,0.07,73
+PROD_00289,Headphones,Philips,Headphones 289,Supplier_C,171.12,90.61,0.47,4.4,2023-01-17,0.12,0.25,0.12,96
+PROD_00163,Headphones,Xiaomi,Headphones 163,Supplier_C,130.7,92.61,0.29,4.3,2023-05-12,0.12,0.25,0.12,18
+PROD_00434,Smartphone and Phone,TechNova,Smartphone 434,Supplier_D,665.62,380.27,0.43,2.7,2023-10-29,0.08,0.22,0.1,54
+PROD_00139,Gaming Console,Xiaomi,Gaming Console 139,Supplier_C,637.98,365.32,0.43,3.3,2024-08-05,0.05,0.12,0.06,92
+PROD_00063,Robot Vacuum,Apple,Robot Vacuum 63,Supplier_A,524.09,352.18,0.33,3.4,2025-12-29,0.1,0.2,0.15,30
+PROD_00136,Headphones,Dell,Headphones 136,Supplier_C,118.4,75.48,0.36,2.9,2024-09-21,0.12,0.25,0.12,18
+PROD_00129,Tablet,LG,Tablet 129,Supplier_C,276.51,143.29,0.48,3.5,2025-12-22,0.06,0.14,0.07,73
+PROD_00487,Monitor,Xiaomi,Monitor 487,Supplier_B,320.32,208.67,0.35,4.3,2024-04-18,0.04,0.1,0.05,87
+PROD_00009,Laptop,Xiaomi,Laptop 9,Supplier_D,1250.96,596.14,0.52,4.1,2025-05-14,0.05,0.12,0.08,62
+PROD_00327,Robot Vacuum,Dell,Robot Vacuum 327,Supplier_A,532.69,271.37,0.49,3.4,2023-03-27,0.1,0.2,0.15,19
+PROD_00474,Laptop,LG,Laptop 474,Supplier_B,1243.38,607.99,0.51,4.2,2025-09-19,0.05,0.12,0.08,65
+PROD_00065,Tablet,Sony,Tablet 65,Supplier_C,355.28,261.86,0.26,4.5,2023-01-12,0.06,0.14,0.07,16
+PROD_00301,Coffee Machine,Xiaomi,Coffee Machine 301,Supplier_D,235.59,116.73,0.5,4.1,2024-02-21,0.07,0.15,0.08,25
+PROD_00015,Robot Vacuum,Lenovo,Robot Vacuum 15,Supplier_C,340.69,179.48,0.47,4.4,2025-10-31,0.1,0.2,0.15,15
+PROD_00157,Smartphone and Phone,Lenovo,Smartphone 157,Supplier_C,704.89,462.77,0.34,4.9,2025-06-16,0.08,0.22,0.1,35
+PROD_00041,Monitor,Philips,Monitor 41,Supplier_B,340.27,191.17,0.44,3.1,2023-06-11,0.04,0.1,0.05,67
+PROD_00380,Tablet,LG,Tablet 380,Supplier_B,369.88,237.23,0.36,3.8,2024-04-10,0.06,0.14,0.07,93
+PROD_00470,Smart Watch,Xiaomi,Smart Watch 470,Supplier_B,300.75,172.86,0.43,4.7,2024-06-14,0.09,0.18,0.1,50
+PROD_00412,Smartphone and Phone,Samsung,Smartphone 412,Supplier_B,780.55,377.7,0.52,4.4,2023-01-01,0.08,0.22,0.1,16
+PROD_00217,Laptop,Philips,Laptop 217,Supplier_D,1153.01,689.14,0.4,3.9,2023-12-07,0.05,0.12,0.08,14
+PROD_00280,Robot Vacuum,TechNova,Robot Vacuum 280,Supplier_A,431.72,263.6,0.39,4.2,2024-12-15,0.1,0.2,0.15,85
+PROD_00482,Gaming Console,Samsung,Gaming Console 482,Supplier_D,687.01,437.97,0.36,4.5,2024-11-18,0.05,0.12,0.06,22
+PROD_00440,Tablet,Dell,Tablet 440,Supplier_C,344.89,170.96,0.5,3.7,2025-07-21,0.06,0.14,0.07,29
+PROD_00338,Tablet,Dell,Tablet 338,Supplier_B,581.46,400.84,0.31,4.5,2024-04-29,0.06,0.14,0.07,42
+PROD_00237,Tablet,Philips,Tablet 237,Supplier_B,569.65,332.29,0.42,5.0,2023-04-30,0.06,0.14,0.07,11
+PROD_00208,Laptop,Apple,Laptop 208,Supplier_C,1641.57,1124.72,0.31,4.6,2025-08-05,0.05,0.12,0.08,41
+PROD_00213,Air Fryer,Sony,Air Fryer 213,Supplier_A,212.92,143.26,0.33,4.3,2023-04-14,0.15,0.3,0.18,4
+PROD_00296,Headphones,Lenovo,Headphones 296,Supplier_C,92.92,66.32,0.29,4.6,2023-11-15,0.12,0.25,0.12,18
+PROD_00500,Smartphone and Phone,Sony,Smartphone 500,Supplier_A,751.16,544.12,0.28,3.8,2025-03-08,0.08,0.22,0.1,73
+PROD_00252,Gaming Console,Lenovo,Gaming Console 252,Supplier_B,631.24,295.12,0.53,3.3,2024-04-26,0.05,0.12,0.06,64
+PROD_00499,Gaming Console,Unknown,Gaming Console 499,Supplier_C,475.29,308.7,0.35,4.3,2025-05-10,0.05,0.12,0.06,54
+PROD_00468,Tablet,Xiaomi,Tablet 468,Supplier_C,373.98,277.47,0.26,4.0,2025-08-30,0.06,0.14,0.07,38
+PROD_00304,Monitor,Lenovo,Monitor 304,Supplier_D,426.93,240.18,0.44,4.5,2025-09-27,0.04,0.1,0.05,36
+PROD_00351,Tablet,Lenovo,Tablet 351,Supplier_A,337.08,158.62,0.53,3.4,2023-03-21,0.06,0.14,0.07,53
+PROD_00270,Air Fryer,Apple,Air Fryer 270,Supplier_C,296.46,148.96,0.5,4.3,2024-09-10,0.15,0.3,0.18,41
+PROD_00202,Tablet,Philips,Tablet 202,Supplier_C,491.86,227.19,0.54,4.2,2024-01-25,0.06,0.14,0.07,88
+PROD_00162,Gaming Console,LG,Gaming Console 162,Supplier_C,636.04,292.7,0.54,4.1,2024-04-05,0.05,0.12,0.06,9
+PROD_00044,Smartphone and Phone,TechNova,Smartphone 44,Supplier_D,802.68,553.43,0.31,5.0,2024-01-29,0.08,0.22,0.1,16
+PROD_00218,Coffee Machine,TechNova,Coffee Machine 218,Supplier_C,383.57,183.57,0.52,4.4,2025-04-12,0.07,0.15,0.08,89
+PROD_00402,Air Fryer,Lenovo,Air Fryer 402,Supplier_C,105.76,66.81,0.37,5.0,2024-10-30,0.15,0.3,0.18,81
+PROD_00191,Laptop,TechNova,Laptop 191,Supplier_B,1360.98,769.07,0.43,4.9,2025-05-17,0.05,0.12,0.08,79
+PROD_00310,Headphones,Sony,Headphones 310,Supplier_D,137.55,85.07,0.38,3.7,2023-04-01,0.12,0.25,0.12,24
+PROD_00260,Tablet,Xiaomi,Tablet 260,Supplier_D,363.64,209.75,0.42,3.4,2024-09-10,0.06,0.14,0.07,12
+PROD_00106,Smart Watch,Dell,Smart Watch 106,Supplier_C,186.06,110.96,0.4,3.4,2025-12-19,0.09,0.18,0.1,9
+PROD_00054,Gaming Console,LG,Gaming Console 54,Supplier_C,704.86,390.42,0.45,4.3,2025-07-17,0.05,0.12,0.06,10
+PROD_00390,Gaming Console,LG,Gaming Console 390,Supplier_B,358.9,177.34,0.51,3.6,2025-11-30,0.05,0.12,0.06,42
+PROD_00002,Monitor,Samsung,Monitor 2,Supplier_D,488.18,222.7,0.54,4.4,2023-02-21,0.04,0.1,0.05,30
+PROD_00451,Smart Watch,Apple,Smart Watch 451,Unknown,231.26,117.26,0.49,4.0,2024-03-24,0.09,0.18,0.1,59
+PROD_00493,Tablet,Samsung,Tablet 493,Supplier_B,419.73,267.41,0.36,3.6,2025-04-14,0.06,0.14,0.07,53
+PROD_00050,Monitor,TechNova,Monitor 50,Supplier_C,449.65,210.2,0.53,3.7,2024-04-21,0.04,0.1,0.05,34
+PROD_00420,Air Fryer,Philips,Air Fryer 420,Supplier_A,163.29,87.01,0.47,4.0,2025-06-24,0.15,0.3,0.18,87
+PROD_00081,Monitor,TechNova,Monitor 81,Supplier_C,415.76,247.02,0.41,3.8,2025-10-19,0.04,0.1,0.05,85
+PROD_00206,Coffee Machine,Philips,Coffee Machine 206,Supplier_A,359.96,165.4,0.54,4.5,2024-01-11,0.07,0.15,0.08,95
+PROD_00035,Laptop,Dell,Laptop 35,Supplier_C,974.65,656.86,0.33,3.4,2024-12-05,0.05,0.12,0.08,67
+PROD_00431,Coffee Machine,Unknown,Coffee Machine 431,Supplier_D,351.64,191.54,0.46,4.4,2024-09-27,0.07,0.15,0.08,54
+PROD_00264,Laptop,LG,Laptop 264,Supplier_B,781.17,435.93,0.44,3.6,2024-05-03,0.05,0.12,0.08,91
+PROD_00428,Smartphone and Phone,Xiaomi,Smartphone 428,Supplier_A,927.64,418.24,0.55,4.3,2024-11-17,0.08,0.22,0.1,13
+PROD_00367,Headphones,Xiaomi,Headphones 367,Supplier_A,146.0,92.0,0.37,4.1,2024-12-20,0.12,0.25,0.12,1
+PROD_00092,Smart Watch,Apple,Smart Watch 92,Supplier_C,106.29,68.02,0.36,4.0,2024-03-25,0.09,0.18,0.1,23
+PROD_00340,Smart Watch,LG,Smart Watch 340,Supplier_D,203.63,102.88,0.49,3.8,2023-12-29,0.09,0.18,0.1,48
+PROD_00484,Monitor,LG,Monitor 484,Supplier_C,282.39,173.57,0.39,4.1,2023-06-15,0.04,0.1,0.05,5
+PROD_00053,Tablet,Sony,Tablet 53,Supplier_A,328.68,157.19,0.52,3.9,2024-07-23,0.06,0.14,0.07,76
+PROD_00346,Tablet,Unknown,Tablet 346,Supplier_D,439.74,307.15,0.3,2.9,2024-05-23,0.06,0.14,0.07,90
+PROD_00265,Tablet,Xiaomi,Tablet 265,Supplier_B,243.43,138.53,0.43,4.3,2024-06-27,0.06,0.14,0.07,68
+PROD_00242,Smart Watch,LG,Smart Watch 242,Supplier_D,220.82,140.27,0.36,3.8,2025-03-09,0.09,0.18,0.1,27
+PROD_00014,Coffee Machine,Apple,Coffee Machine 14,Supplier_A,326.7,173.94,0.47,4.9,2024-04-21,0.07,0.15,0.08,99
+PROD_00316,Monitor,Samsung,Monitor 316,Supplier_C,457.69,231.29,0.49,4.8,2025-06-23,0.04,0.1,0.05,77
+PROD_00089,Smartphone and Phone,Apple,Smartphone 89,Supplier_C,899.27,510.5,0.43,3.1,2025-05-27,0.08,0.22,0.1,98
+PROD_00388,Air Fryer,Philips,Air Fryer 388,Supplier_A,252.75,157.73,0.38,4.1,2025-06-12,0.15,0.3,0.18,31
+PROD_00274,Gaming Console,Dell,Gaming Console 274,Supplier_C,588.14,397.74,0.32,3.3,2023-07-24,0.05,0.12,0.06,73
+PROD_00167,Gaming Console,Xiaomi,Gaming Console 167,Supplier_B,474.98,346.63,0.27,3.4,2024-03-27,0.05,0.12,0.06,29
+PROD_00329,Robot Vacuum,Xiaomi,Robot Vacuum 329,Supplier_A,408.18,287.84,0.29,3.6,2025-01-16,0.1,0.2,0.15,81
+PROD_00135,Coffee Machine,Xiaomi,Coffee Machine 135,Supplier_C,433.84,203.96,0.53,4.0,2025-01-13,0.07,0.15,0.08,56
+PROD_00307,Robot Vacuum,Unknown,Robot Vacuum 307,Supplier_B,464.05,298.39,0.36,3.5,2023-07-09,0.1,0.2,0.15,99
+PROD_00491,Headphones,Dell,Headphones 491,Supplier_B,130.55,69.26,0.47,3.3,2023-05-12,0.12,0.25,0.12,38
+PROD_00320,Smartphone and Phone,Unknown,Smartphone 320,Supplier_B,728.87,329.53,0.55,4.1,2023-04-06,0.08,0.22,0.1,46
+PROD_00244,Laptop,Xiaomi,Laptop 244,Supplier_A,1227.43,597.72,0.51,4.7,2025-12-23,0.05,0.12,0.08,31
+PROD_00055,Smart Watch,Apple,Smart Watch 55,Supplier_B,197.78,111.23,0.44,4.1,2025-01-17,0.09,0.18,0.1,96
+PROD_00364,Monitor,Lenovo,Monitor 364,Supplier_C,170.33,98.85,0.42,3.7,2024-07-24,0.04,0.1,0.05,26
+PROD_00051,Smart Watch,Xiaomi,Smart Watch 51,Supplier_D,272.0,145.24,0.47,4.6,2023-07-26,0.09,0.18,0.1,63
+PROD_00466,Laptop,Apple,Laptop 466,Supplier_B,1343.21,868.25,0.35,4.4,2025-07-02,0.05,0.12,0.08,57
+PROD_00175,Tablet,LG,Tablet 175,Supplier_B,450.98,250.32,0.44,3.7,2023-05-26,0.06,0.14,0.07,47
+PROD_00446,Air Fryer,Dell,Air Fryer 446,Supplier_B,193.36,100.37,0.48,4.4,2024-05-14,0.15,0.3,0.18,33
+PROD_00190,Smart Watch,Samsung,Smart Watch 190,Supplier_B,324.69,150.57,0.54,3.2,2024-12-26,0.09,0.18,0.1,64
+PROD_00464,Coffee Machine,Lenovo,Coffee Machine 464,Supplier_C,227.66,160.84,0.29,3.5,2025-10-30,0.07,0.15,0.08,68
+PROD_00188,Smartphone and Phone,Philips,Smartphone 188,Supplier_D,916.78,668.89,0.27,3.3,2023-07-18,0.08,0.22,0.1,20
+PROD_00170,Coffee Machine,Lenovo,Coffee Machine 170,Supplier_D,224.54,116.78,0.48,3.5,2023-01-05,0.07,0.15,0.08,65
+PROD_00059,Monitor,Samsung,Monitor 59,Supplier_C,291.98,205.39,0.3,3.8,2024-03-05,0.04,0.1,0.05,7
+PROD_00049,Laptop,LG,Laptop 49,Supplier_B,710.71,478.46,0.33,3.0,2023-06-13,0.05,0.12,0.08,62
+PROD_00345,Tablet,Lenovo,Tablet 345,Supplier_C,416.84,276.4,0.34,4.7,2025-04-23,0.06,0.14,0.07,66
+PROD_00236,Robot Vacuum,LG,Robot Vacuum 236,Supplier_C,362.97,206.47,0.43,3.3,2024-03-21,0.1,0.2,0.15,60
+PROD_00253,Headphones,Xiaomi,Headphones 253,Supplier_A,189.08,110.2,0.42,4.5,2025-04-06,0.12,0.25,0.12,75
+PROD_00022,Coffee Machine,Sony,Coffee Machine 22,Supplier_D,203.8,151.12,0.26,4.7,2023-01-14,0.07,0.15,0.08,39
+PROD_00314,Air Fryer,Lenovo,Air Fryer 314,Supplier_D,191.51,120.55,0.37,3.9,2024-06-20,0.15,0.3,0.18,45
+PROD_00460,Gaming Console,TechNova,Gaming Console 460,Supplier_A,598.28,310.28,0.48,4.3,2025-08-09,0.05,0.12,0.06,22
+PROD_00161,Tablet,Xiaomi,Tablet 161,Supplier_A,535.48,249.25,0.53,4.5,2024-05-22,0.06,0.14,0.07,23
+PROD_00277,Laptop,LG,Laptop 277,Supplier_D,1306.94,872.12,0.33,4.2,2025-02-11,0.05,0.12,0.08,63
+PROD_00444,Robot Vacuum,TechNova,Robot Vacuum 444,Supplier_A,539.38,269.24,0.5,4.0,2025-09-10,0.1,0.2,0.15,47
+PROD_00192,Headphones,Apple,Headphones 192,Supplier_A,128.27,94.06,0.27,3.4,2025-04-21,0.12,0.25,0.12,39
+PROD_00386,Coffee Machine,TechNova,Coffee Machine 386,Supplier_A,333.66,154.63,0.54,3.5,2024-06-05,0.07,0.15,0.08,47
+PROD_00294,Air Fryer,Lenovo,Air Fryer 294,Supplier_B,143.04,83.22,0.42,3.0,2023-08-25,0.15,0.3,0.18,22
+PROD_00414,Monitor,Xiaomi,Monitor 414,Supplier_A,336.44,242.86,0.28,4.4,2024-10-08,0.04,0.1,0.05,39
+PROD_00344,Laptop,LG,Laptop 344,Supplier_C,1209.02,572.86,0.53,4.2,2024-11-11,0.05,0.12,0.08,61
+PROD_00258,Smart Watch,Samsung,Smart Watch 258,Supplier_C,206.44,104.68,0.49,3.2,2025-05-08,0.09,0.18,0.1,44
+PROD_00309,Laptop,Xiaomi,Laptop 309,Supplier_D,1075.14,613.58,0.43,3.4,2024-07-20,0.05,0.12,0.08,93
+PROD_00150,Smart Watch,Lenovo,Smart Watch 150,Supplier_B,148.15,91.3,0.38,4.3,2025-12-16,0.09,0.18,0.1,76
+PROD_00131,Laptop,Samsung,Laptop 131,Supplier_C,1273.32,705.29,0.45,4.0,2024-10-25,0.05,0.12,0.08,34
+PROD_00152,Monitor,Samsung,Monitor 152,Supplier_D,453.79,259.26,0.43,4.1,2024-03-09,0.04,0.1,0.05,54
+PROD_00360,Smartphone and Phone,Xiaomi,Smartphone 360,Supplier_D,990.06,710.56,0.28,4.9,2023-02-18,0.08,0.22,0.1,93
+PROD_00100,Coffee Machine,Samsung,Coffee Machine 100,Supplier_B,290.42,204.26,0.3,3.6,2023-11-24,0.07,0.15,0.08,38
+PROD_00373,Air Fryer,Lenovo,Air Fryer 373,Supplier_C,178.16,107.29,0.4,3.6,2024-06-18,0.15,0.3,0.18,13
+PROD_00088,Monitor,Apple,Monitor 88,Supplier_C,357.69,236.52,0.34,4.7,2024-06-22,0.04,0.1,0.05,38
+PROD_00459,Robot Vacuum,Sony,Robot Vacuum 459,Supplier_D,672.34,351.04,0.48,3.4,2023-01-10,0.1,0.2,0.15,87
+PROD_00331,Smart Watch,Philips,Smart Watch 331,Supplier_D,206.98,101.9,0.51,4.6,2025-01-02,0.09,0.18,0.1,57
+PROD_00215,Laptop,Philips,Laptop 215,Supplier_A,710.11,445.74,0.37,3.7,2023-07-11,0.05,0.12,0.08,12
+PROD_00467,Air Fryer,LG,Air Fryer 467,Supplier_C,107.52,62.1,0.42,4.2,2023-11-22,0.15,0.3,0.18,53
+PROD_00122,Laptop,Dell,Laptop 122,Supplier_A,1651.9,992.27,0.4,3.5,2023-08-06,0.05,0.12,0.08,29
+PROD_00021,Robot Vacuum,Philips,Robot Vacuum 21,Supplier_D,322.64,168.82,0.48,4.5,2024-07-23,0.1,0.2,0.15,96
+PROD_00189,Laptop,Philips,Laptop 189,Supplier_A,1144.09,757.9,0.34,3.8,2025-01-06,0.05,0.12,0.08,10
+PROD_00072,Gaming Console,Sony,Gaming Console 72,Supplier_D,493.02,291.18,0.41,4.0,2024-04-14,0.05,0.12,0.06,72
+PROD_00107,Monitor,Philips,Monitor 107,Supplier_B,324.64,235.44,0.27,4.5,2024-05-29,0.04,0.1,0.05,94
+PROD_00271,Smart Watch,Samsung,Smart Watch 271,Supplier_D,199.56,93.88,0.53,3.5,2023-05-29,0.09,0.18,0.1,25
+PROD_00349,Smartphone and Phone,Xiaomi,Smartphone 349,Supplier_B,914.26,430.52,0.53,3.4,2023-08-10,0.08,0.22,0.1,73
+PROD_00436,Monitor,Philips,Monitor 436,Supplier_A,366.76,222.39,0.39,4.4,2023-04-05,0.04,0.1,0.05,42
+PROD_00103,Gaming Console,Philips,Gaming Console 103,Supplier_B,526.94,250.87,0.52,4.7,2025-02-27,0.05,0.12,0.06,8

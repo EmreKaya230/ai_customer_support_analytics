@@ -1,0 +1,9 @@
+segment,group,customers,churn_rate,p_value
+Refund,Had a refund,8098,25.59,0.599
+Refund,No refund,11902,25.93,0.599
+Damaged shipment,Had a damaged shipment,2788,25.79,1.000
+Damaged shipment,No damaged shipment,17212,25.79,1.000
+Mostly negative chats,Mostly negative,1668,26.20,0.712
+Mostly negative chats,Other,18332,25.75,0.712
+Unresolved negative chat,Had an unresolved negative chat,12504,25.79,1.000
+Unresolved negative chat,Other,7496,25.79,1.000
